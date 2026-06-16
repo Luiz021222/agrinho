@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-flex">
+            <div class="logo">Agro<span>Sustentável</span></div>
+            
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="navMenu">
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#dados">Impacto</a></li>
+                    <li><a href="#equilibrio">O Equilíbrio</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Agro Forte, Futuro Sustentável</h1>
+            <p>O equilíbrio perfeito entre a produtividade no campo e a preservação ambiental.</p>
+            <a href="#dados" class="btn">Ver Dados de Impacto</a>
+        </div>
+    </section>
+
+    <section id="dados" class="counters-section container">
+        <h2>Nosso Impacto em Números</h2>
+        <p class="section-subtitle">A evolução da tecnologia aplicada à sustentabilidade.</p>
+        
+        <div class="counters-grid">
+            <div class="counter-card">
+                <div class="counter" data-target="45">0</div>
+                <p>% de Redução no Uso de Água</p>
+            </div>
+            <div class="counter-card">
+                <div class="counter" data-target="30">0</div>
+                <p>% Mais Produtividade por Hectare</p>
+            </div>
+            <div class="counter-card">
+                <div class="counter" data-target="120">0</div>
+                <p>Mil Hectares Reflorestados</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="equilibrio" class="interactive-section">
+        <div class="container">
+            <h2>Como Alcançamos o Equilíbrio?</h2>
+            <p class="section-subtitle">Clique nos botões abaixo para entender cada pilar da nossa produção.</p>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-tab="todos">Ver Tudo</button>
+                <button class="filter-btn" data-tab="producao">Foco na Produção</button>
+                <button class="filter-btn" data-tab="ambiente">Foco no Meio Ambiente</button>
+            </div>
+
+            <div class="content-grid" id="filterableGrid">
+                <div class="info-box" data-category="producao">
+                    <h3>Tecnologia de Precisão</h3>
+                    <p>Uso de drones e sensores GPS para aplicar insumos apenas onde é necessário, evitando excessos.</p>
+                </div>
+                <div class="info-box" data-category="ambiente">
+                    <h3>Corredores Ecológicos</h3>
+                    <p>Conexão de áreas de mata nativa para permitir o trânsito seguro de animais selvagens entre plantações.</p>
+                </div>
+                <div class="info-box" data-category="producao">
+                    <h3>Rotação de Culturas</h3>
+                    <p>Alternar os tipos de planta no mesmo solo para manter os nutrientes naturais sem esgotar a terra.</p>
+                </div>
+                <div class="info-box" data-category="ambiente">
+                    <h3>Créditos de Carbono</h3>
+                    <p>Propriedades agrícolas que capturam mais CO₂ do que emitem, ajudando a frear as mudanças climáticas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contato">
+        <div class="container">
+            <p>&copy; 2026 Agro Sustentável. Tecnologia a serviço da Terra.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
